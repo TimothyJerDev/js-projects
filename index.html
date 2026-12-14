@@ -6,8 +6,39 @@
   <title>Simplified Flix</title>
   <link rel="stylesheet" href="style.css">
   <script src="app.js defer"></script>
+  <script src="https://kit.fontawesome.com/58ca7702b1.js" crossorigin="anonymous"></script>
 </head>
 <body>
-  
+  <nav>
+    <div class="logo">
+      <img class="logo__img" src="assets/fes-logo.png" alt="">
+      <div class="logo__title"><span>Simplified</span> Flix</div>
+    </div>
+      <form id="searchForm" class="search-from">
+        <div class="search-form__group">
+          <input type="text" class="search-form__input" id="searchInput" placeholder="Search Movies" required>
+          <button class="search-form__button" type="submit" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </form>
+  </nav>
+  <main>
+    <div class="controls">
+      <p class="resultsInfo" id="resultsInfo">
+        <span>Showing:</span>
+      </p>
+      <div>
+        <label for="sortSelect">Sort:</label>
+        <select id="sortSelect">
+          <option value="default">Default</option>
+          <option value="a-z">A - Z</option>
+          <option value="z-a">Z - A</option>
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+        </select>
+      </div>
+    </div>
+  </main>
 </body>
 </html>
