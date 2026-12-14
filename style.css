@@ -17,6 +17,12 @@ body {
   background-position: center;
 }
 
+@property --nav-angle {
+  syntax: "angle";
+  inherits: false;
+  initial-value: 135deg;
+}
+
 /*
 
 Nav
@@ -24,7 +30,7 @@ Nav
  */
 
 nav {
-  background-image: linear-gradient( 135deg, rgba(0, 0, 0, 0.8), rgba(78, 78, 78, 0.7));
+  background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.8), rgba(78, 78, 78, 0.7));
   background-size: 100% 100%;
   background-repeat: no-repeat;
   color: white;
@@ -33,7 +39,24 @@ nav {
   align-items: center;
   padding: 12px 24px 24px;
   border-radius: 0px 0px 20% 20%;
-  transition: --nav-angle 300ms, 1s;
+  transition: --nav-angle 300ms, all 1s ease;
+}
+
+nav:has(.search-form__input:hover) {
+  --nav-angle: 184deg;
+  background-image: linear-gradient(var(--nav-angle), rgba(0, 0, 0, 0.8), rgba(78, 78, 78, 0.7)),
+  linear-gradient(90deg, transparent 10%, rgba(0, 181, 231, 0.9) 30%, rgba(255, 255, 255, 1) 50%, rgba(0, 255, 42, 0.4) 70%, transparent 90%);
+  background-size: 100% 100%, 250% 100%;
+  animation: navShimmer 1.5s linear infinite;
+}
+
+@keyframes navShimmer {
+  0% {
+    background-position: -250% 0;
+  }
+  100% {
+    background-position: 250% 0;
+  }
 }
 
 .logo {
@@ -144,4 +167,54 @@ main {
   border-color: gray;
   padding: 2px;
   border-radius: 16px;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  justify-content: center;
+  margin: -20px auto;
+}
+
+.movie-card {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.movie-card__img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: all 300ms ease;
+}
+
+.movie-card__img:hover {
+  box-shadow: 1px 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.movie-card__title {
+  font-size: 16px;
+  margin: 10px 0 5px 0;
+}
+
+.movie-card__year {
+  margin: 0;
+  color: #666;
+}
+
+/* 
+
+Footer
+
+*/
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  margin-top: 20px;
 }
