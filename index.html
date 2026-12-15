@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simplified Flix</title>
   <link rel="stylesheet" href="style.css">
-  <script src="app.js defer"></script>
+  <script src="app.js" defer></script>
   <script src="https://kit.fontawesome.com/58ca7702b1.js" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -30,7 +30,7 @@
       </p>
       <div>
         <label for="sortSelect">Sort:</label>
-        <select id="sortSelect">
+        <select id="sortSelect" onchange="filterMovies(event)">
           <option value="default">Default</option>
           <option value="a-z">A - Z</option>
           <option value="z-a">Z - A</option>
