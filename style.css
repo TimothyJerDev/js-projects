@@ -80,7 +80,7 @@ nav:has(.search-form__input:hover) {
   font-weight: 500;
 }
 
-.search-from {
+.search-form {
   justify-self: center;
   display: flex;
   grid-column: 2;

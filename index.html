@@ -14,7 +14,7 @@
       <img class="logo__img" src="assets/fes-logo.png" alt="">
       <div class="logo__title"><span>Simplified</span> Flix</div>
     </div>
-      <form id="searchForm" class="search-from">
+      <form id="searchForm" class="search-form" onsubmit="searchMovies(event)">
         <div class="search-form__group">
           <input type="text" class="search-form__input" id="searchInput" placeholder="Search Movies" required>
           <button class="search-form__button" type="submit" aria-label="Search">
@@ -40,9 +40,9 @@
       </div>
     </div>
     <div class="movies-grid" id="moviesGrid">
-      <div class="movie-card__poster-placeholder">
+      <!-- <div class="movie-card__poster-placeholder">
         Movie Poster<br/>Not Available
-      </div>
+      </div> -->
     </div>
   </main>
   <footer>
