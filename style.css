@@ -205,6 +205,27 @@ main {
   color: #666;
 }
 
+.movie-card__poster-placeholder {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(145deg, #333, #222, #333);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: #999;
+  font-size: 14px;
+  border: 1px solid #222222;
+  border-radius: 12px;
+  margin: 0 auto;
+  transition: all 300ms ease;
+}
+
+.movie-card__poster-placeholder:hover {
+  box-shadow: 1px 8px 24px rgba(0, 0, 0, 0.5);
+}
+
 /* 
 
 Footer
